@@ -1,2 +1,3 @@
 # Collaborative-UGV-UAV-Arc-Routing-for-Urban-Road-Inspection
-Code for Paper 
+Research Data for Paper 
+The data includes small-scale and large-scale instances.
